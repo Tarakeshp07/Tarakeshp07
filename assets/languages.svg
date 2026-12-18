@@ -14,17 +14,17 @@
   <text x="25" y="38" class="title">Most Used Languages</text>
   <clipPath id="bar"><rect x="25" y="55" width="430.0" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar)">
-    <rect x="25.00" y="55" width="353.22" height="10" fill="#3178c6"/>
-    <rect x="377.72" y="55" width="44.18" height="10" fill="#f1e05a"/>
-    <rect x="421.41" y="55" width="13.53" height="10" fill="#00B4AB"/>
-    <rect x="434.44" y="55" width="12.16" height="10" fill="#3572A5"/>
-    <rect x="446.09" y="55" width="3.77" height="10" fill="#336790"/>
-    <rect x="449.36" y="55" width="2.55" height="10" fill="#663399"/>
-    <rect x="451.41" y="55" width="2.32" height="10" fill="#f7931e"/>
-    <rect x="453.23" y="55" width="2.27" height="10" fill="#89e051"/>
+    <rect x="25.00" y="55" width="353.72" height="10" fill="#3178c6"/>
+    <rect x="378.22" y="55" width="43.86" height="10" fill="#f1e05a"/>
+    <rect x="421.58" y="55" width="13.43" height="10" fill="#00B4AB"/>
+    <rect x="434.51" y="55" width="12.07" height="10" fill="#3572A5"/>
+    <rect x="446.08" y="55" width="3.82" height="10" fill="#336790"/>
+    <rect x="449.40" y="55" width="2.53" height="10" fill="#663399"/>
+    <rect x="451.44" y="55" width="2.31" height="10" fill="#f7931e"/>
+    <rect x="453.24" y="55" width="2.26" height="10" fill="#89e051"/>
   </g>
-  <g class="fade" style="animation-delay:0.10s"><circle cx="30" cy="88" r="5" fill="#3178c6"/><text x="42" y="92" class="small">TypeScript 82.0%</text></g>
-  <g class="fade" style="animation-delay:0.18s"><circle cx="245" cy="88" r="5" fill="#f1e05a"/><text x="257" y="92" class="small">JavaScript 10.2%</text></g>
+  <g class="fade" style="animation-delay:0.10s"><circle cx="30" cy="88" r="5" fill="#3178c6"/><text x="42" y="92" class="small">TypeScript 82.1%</text></g>
+  <g class="fade" style="animation-delay:0.18s"><circle cx="245" cy="88" r="5" fill="#f1e05a"/><text x="257" y="92" class="small">JavaScript 10.1%</text></g>
   <g class="fade" style="animation-delay:0.26s"><circle cx="30" cy="114" r="5" fill="#00B4AB"/><text x="42" y="118" class="small">Dart 3.0%</text></g>
   <g class="fade" style="animation-delay:0.34s"><circle cx="245" cy="114" r="5" fill="#3572A5"/><text x="257" y="118" class="small">Python 2.7%</text></g>
   <g class="fade" style="animation-delay:0.42s"><circle cx="30" cy="140" r="5" fill="#336790"/><text x="42" y="144" class="small">PLpgSQL 0.8%</text></g>
