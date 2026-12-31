@@ -14,16 +14,16 @@
   <text x="25" y="38" class="title">Most Used Languages</text>
   <clipPath id="bar"><rect x="25" y="55" width="430.0" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar)">
-    <rect x="25.00" y="55" width="352.97" height="10" fill="#3178c6"/>
-    <rect x="377.47" y="55" width="43.88" height="10" fill="#f1e05a"/>
-    <rect x="420.85" y="55" width="14.19" height="10" fill="#00B4AB"/>
-    <rect x="434.54" y="55" width="12.00" height="10" fill="#3572A5"/>
-    <rect x="446.04" y="55" width="3.80" height="10" fill="#336790"/>
-    <rect x="449.34" y="55" width="2.54" height="10" fill="#663399"/>
-    <rect x="451.38" y="55" width="2.32" height="10" fill="#89e051"/>
+    <rect x="25.00" y="55" width="352.82" height="10" fill="#3178c6"/>
+    <rect x="377.32" y="55" width="43.93" height="10" fill="#f1e05a"/>
+    <rect x="420.75" y="55" width="14.19" height="10" fill="#00B4AB"/>
+    <rect x="434.43" y="55" width="12.07" height="10" fill="#3572A5"/>
+    <rect x="446.01" y="55" width="3.80" height="10" fill="#336790"/>
+    <rect x="449.31" y="55" width="2.58" height="10" fill="#663399"/>
+    <rect x="451.39" y="55" width="2.32" height="10" fill="#89e051"/>
     <rect x="453.20" y="55" width="2.30" height="10" fill="#f7931e"/>
   </g>
-  <g class="fade" style="animation-delay:0.10s"><circle cx="30" cy="88" r="5" fill="#3178c6"/><text x="42" y="92" class="small">TypeScript 82.0%</text></g>
+  <g class="fade" style="animation-delay:0.10s"><circle cx="30" cy="88" r="5" fill="#3178c6"/><text x="42" y="92" class="small">TypeScript 81.9%</text></g>
   <g class="fade" style="animation-delay:0.18s"><circle cx="245" cy="88" r="5" fill="#f1e05a"/><text x="257" y="92" class="small">JavaScript 10.1%</text></g>
   <g class="fade" style="animation-delay:0.26s"><circle cx="30" cy="114" r="5" fill="#00B4AB"/><text x="42" y="118" class="small">Dart 3.2%</text></g>
   <g class="fade" style="animation-delay:0.34s"><circle cx="245" cy="114" r="5" fill="#3572A5"/><text x="257" y="118" class="small">Python 2.7%</text></g>
