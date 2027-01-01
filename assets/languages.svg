@@ -14,14 +14,14 @@
   <text x="25" y="38" class="title">Most Used Languages</text>
   <clipPath id="bar"><rect x="25" y="55" width="430.0" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar)">
-    <rect x="25.00" y="55" width="352.71" height="10" fill="#3178c6"/>
-    <rect x="377.21" y="55" width="44.03" height="10" fill="#f1e05a"/>
-    <rect x="420.74" y="55" width="14.18" height="10" fill="#00B4AB"/>
-    <rect x="434.42" y="55" width="12.07" height="10" fill="#3572A5"/>
-    <rect x="445.99" y="55" width="3.80" height="10" fill="#336790"/>
-    <rect x="449.29" y="55" width="2.60" height="10" fill="#663399"/>
-    <rect x="451.39" y="55" width="2.32" height="10" fill="#89e051"/>
-    <rect x="453.20" y="55" width="2.30" height="10" fill="#f7931e"/>
+    <rect x="25.00" y="55" width="352.67" height="10" fill="#3178c6"/>
+    <rect x="377.17" y="55" width="44.05" height="10" fill="#f1e05a"/>
+    <rect x="420.72" y="55" width="14.18" height="10" fill="#00B4AB"/>
+    <rect x="434.40" y="55" width="12.07" height="10" fill="#3572A5"/>
+    <rect x="445.97" y="55" width="3.80" height="10" fill="#336790"/>
+    <rect x="449.27" y="55" width="2.61" height="10" fill="#663399"/>
+    <rect x="451.38" y="55" width="2.32" height="10" fill="#89e051"/>
+    <rect x="453.20" y="55" width="2.30" height="10" fill="#dea584"/>
   </g>
   <g class="fade" style="animation-delay:0.10s"><circle cx="30" cy="88" r="5" fill="#3178c6"/><text x="42" y="92" class="small">TypeScript 81.9%</text></g>
   <g class="fade" style="animation-delay:0.18s"><circle cx="245" cy="88" r="5" fill="#f1e05a"/><text x="257" y="92" class="small">JavaScript 10.1%</text></g>
@@ -30,5 +30,5 @@
   <g class="fade" style="animation-delay:0.42s"><circle cx="30" cy="140" r="5" fill="#336790"/><text x="42" y="144" class="small">PLpgSQL 0.8%</text></g>
   <g class="fade" style="animation-delay:0.50s"><circle cx="245" cy="140" r="5" fill="#663399"/><text x="257" y="144" class="small">CSS 0.5%</text></g>
   <g class="fade" style="animation-delay:0.58s"><circle cx="30" cy="166" r="5" fill="#89e051"/><text x="42" y="170" class="small">Shell 0.4%</text></g>
-  <g class="fade" style="animation-delay:0.66s"><circle cx="245" cy="166" r="5" fill="#f7931e"/><text x="257" y="170" class="small">Handlebars 0.4%</text></g>
+  <g class="fade" style="animation-delay:0.66s"><circle cx="245" cy="166" r="5" fill="#dea584"/><text x="257" y="170" class="small">Rust 0.4%</text></g>
 </svg>
